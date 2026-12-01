@@ -6,7 +6,7 @@
 (function () {
   'use strict';
   const $ = (id) => document.getElementById(id);
-  const SB = 'https://wlsvbziqtcztchbicazp.supabase.co', KEY = '';
+  const SB = 'https://wlsvbziqtcztchbicazp.supabase.co', KEY = 'sb_publishable_LlkzvD3PIgFpYWyGFd5vYg_dheFS8nA';
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const cdn = (url) => '.' + url;
 
